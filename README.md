@@ -1,4 +1,4 @@
-## Laravel Multi Tenancy | Custom Implementation | Single Database Approach | Course Files on Udemy
+## Laravel Multi Tenancy | Custom Implementation | Single Database Approach
 
 **Created By :** Ahmed Ismail
 **Email :** ahmed1kaballo@gmail.com
